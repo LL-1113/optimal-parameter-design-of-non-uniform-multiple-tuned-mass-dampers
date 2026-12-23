@@ -1,0 +1,1 @@
+# optimal-parameter-design-of-non-uniform-multiple-tuned-mass-dampers
